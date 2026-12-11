@@ -1,194 +1,194 @@
 {
   "source": "Yahoo Finance · NSE",
   "mode": "snapshot",
-  "collectedAt": "2026-12-10T19:32:02.681126+00:00",
+  "collectedAt": "2026-12-11T20:45:26.269561+00:00",
   "quotes": [
     {
       "symbol": "ZOMIIM",
       "ticker": "ETERNAL.NS",
-      "price": 406.65,
-      "previousClose": 402.35,
+      "price": 408.0,
+      "previousClose": 406.65,
       "low52": 212.6,
       "high52": 410.0,
-      "asOf": "2026-12-10T10:09:35+00:00",
+      "asOf": "2026-12-11T10:09:06+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/ETERNAL.NS/"
     },
     {
       "symbol": "ADAPOR",
       "ticker": "ADANIPORTS.NS",
-      "price": 1882.8,
-      "previousClose": 1909.0,
+      "price": 1872.6,
+      "previousClose": 1882.8,
       "low52": 1292.0,
       "high52": 1979.0,
-      "asOf": "2026-12-10T10:09:35+00:00",
+      "asOf": "2026-12-11T10:09:06+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/ADANIPORTS.NS/"
     },
     {
       "symbol": "ADAPOW",
       "ticker": "ADANIPOWER.NS",
-      "price": 189.5,
-      "previousClose": 185.7,
+      "price": 188.49,
+      "previousClose": 189.5,
       "low52": 128.1,
       "high52": 254.2,
-      "asOf": "2026-12-10T10:09:35+00:00",
+      "asOf": "2026-12-11T10:09:06+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/ADANIPOWER.NS/"
     },
     {
       "symbol": "YESBANK",
       "ticker": "YESBANK.NS",
-      "price": 18.07,
-      "previousClose": 18.29,
+      "price": 18.06,
+      "previousClose": 18.07,
       "low52": 15.1,
       "high52": 25.78,
-      "asOf": "2026-12-10T10:09:35+00:00",
+      "asOf": "2026-12-11T10:09:06+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/YESBANK.NS/"
     },
     {
       "symbol": "JIOFIN",
       "ticker": "JIOFIN.NS",
-      "price": 212.65,
-      "previousClose": 215.7,
+      "price": 213.1,
+      "previousClose": 212.65,
       "low52": 202.51,
       "high52": 306.0,
-      "asOf": "2026-12-10T10:09:35+00:00",
+      "asOf": "2026-12-11T10:09:06+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/JIOFIN.NS/"
     },
     {
       "symbol": "CIPLA",
       "ticker": "CIPLA.NS",
-      "price": 1492.0,
-      "previousClose": 1487.0,
+      "price": 1496.0,
+      "previousClose": 1492.0,
       "low52": 1165.7,
       "high52": 1539.7,
-      "asOf": "2026-12-10T10:09:35+00:00",
+      "asOf": "2026-12-11T10:09:06+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/CIPLA.NS/"
     },
     {
       "symbol": "ADAENT",
       "ticker": "ADANIENT.NS",
-      "price": 2512.7,
-      "previousClose": 2514.0,
+      "price": 2475.4,
+      "previousClose": 2512.7,
       "low52": 1753.0,
       "high52": 3245.0,
-      "asOf": "2026-12-10T10:09:35+00:00",
+      "asOf": "2026-12-11T10:09:06+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/ADANIENT.NS/"
     }
   ],
   "mutualFunds": {
     "source": "AMFI",
-    "checkedAt": "2026-12-10T19:35:00.192241+00:00",
+    "checkedAt": "2026-12-11T20:48:25.205505+00:00",
     "refreshFailed": false,
     "funds": [
       {
         "schemeCode": "103504",
         "name": "SBI Large Cap Fund",
         "plan": "Regular Growth",
-        "nav": 98.302,
-        "navDate": "2026-12-10",
+        "nav": 99.0752,
+        "navDate": "2026-12-11",
         "weeklyHistory": [
           {
-            "navDate": "2026-09-17",
-            "nav": 90.3723,
-            "previousDate": "2026-09-10",
-            "previousNav": 91.0451,
-            "change": -0.6728,
-            "changePercent": -0.739
+            "navDate": "2026-09-18",
+            "nav": 91.1604,
+            "previousDate": "2026-09-11",
+            "previousNav": 90.8433,
+            "change": 0.3171,
+            "changePercent": 0.3491
           },
           {
-            "navDate": "2026-09-24",
-            "nav": 90.3696,
-            "previousDate": "2026-09-17",
-            "previousNav": 90.3723,
-            "change": -0.0027,
-            "changePercent": -0.003
+            "navDate": "2026-09-25",
+            "nav": 90.723,
+            "previousDate": "2026-09-18",
+            "previousNav": 91.1604,
+            "change": -0.4374,
+            "changePercent": -0.4798
           },
           {
             "navDate": "2026-10-01",
             "nav": 88.5849,
-            "previousDate": "2026-09-24",
-            "previousNav": 90.3696,
-            "change": -1.7847,
-            "changePercent": -1.9749
+            "previousDate": "2026-09-25",
+            "previousNav": 90.723,
+            "change": -2.1381,
+            "changePercent": -2.3567
           },
           {
-            "navDate": "2026-10-08",
-            "nav": 87.5159,
+            "navDate": "2026-10-09",
+            "nav": 88.3982,
             "previousDate": "2026-10-01",
             "previousNav": 88.5849,
-            "change": -1.069,
-            "changePercent": -1.2068
+            "change": -0.1867,
+            "changePercent": -0.2108
           },
           {
-            "navDate": "2026-10-15",
-            "nav": 89.4566,
-            "previousDate": "2026-10-08",
-            "previousNav": 87.5159,
-            "change": 1.9407,
-            "changePercent": 2.2175
+            "navDate": "2026-10-16",
+            "nav": 89.8355,
+            "previousDate": "2026-10-09",
+            "previousNav": 88.3982,
+            "change": 1.4373,
+            "changePercent": 1.6259
           },
           {
-            "navDate": "2026-10-22",
-            "nav": 87.7447,
-            "previousDate": "2026-10-15",
-            "previousNav": 89.4566,
-            "change": -1.7119,
-            "changePercent": -1.9137
+            "navDate": "2026-10-23",
+            "nav": 86.8376,
+            "previousDate": "2026-10-16",
+            "previousNav": 89.8355,
+            "change": -2.9979,
+            "changePercent": -3.3371
           },
           {
-            "navDate": "2026-10-29",
-            "nav": 88.9067,
-            "previousDate": "2026-10-22",
-            "previousNav": 87.7447,
-            "change": 1.162,
-            "changePercent": 1.3243
+            "navDate": "2026-10-30",
+            "nav": 89.1219,
+            "previousDate": "2026-10-23",
+            "previousNav": 86.8376,
+            "change": 2.2843,
+            "changePercent": 2.6305
           },
           {
-            "navDate": "2026-11-05",
-            "nav": 94.1395,
-            "previousDate": "2026-10-29",
-            "previousNav": 88.9067,
-            "change": 5.2328,
-            "changePercent": 5.8857
+            "navDate": "2026-11-06",
+            "nav": 95.1737,
+            "previousDate": "2026-10-30",
+            "previousNav": 89.1219,
+            "change": 6.0518,
+            "changePercent": 6.7905
           },
           {
-            "navDate": "2026-11-12",
-            "nav": 96.9615,
-            "previousDate": "2026-11-05",
-            "previousNav": 94.1395,
-            "change": 2.822,
-            "changePercent": 2.9977
+            "navDate": "2026-11-13",
+            "nav": 96.2826,
+            "previousDate": "2026-11-06",
+            "previousNav": 95.1737,
+            "change": 1.1089,
+            "changePercent": 1.1651
           },
           {
-            "navDate": "2026-11-19",
-            "nav": 97.104,
-            "previousDate": "2026-11-12",
-            "previousNav": 96.9615,
-            "change": 0.1425,
-            "changePercent": 0.147
+            "navDate": "2026-11-20",
+            "nav": 98.1334,
+            "previousDate": "2026-11-13",
+            "previousNav": 96.2826,
+            "change": 1.8508,
+            "changePercent": 1.9223
           },
           {
-            "navDate": "2026-11-26",
-            "nav": 97.8838,
-            "previousDate": "2026-11-19",
-            "previousNav": 97.104,
-            "change": 0.7798,
-            "changePercent": 0.8031
+            "navDate": "2026-11-27",
+            "nav": 97.0012,
+            "previousDate": "2026-11-20",
+            "previousNav": 98.1334,
+            "change": -1.1322,
+            "changePercent": -1.1537
           },
           {
-            "navDate": "2026-12-03",
-            "nav": 98.1933,
-            "previousDate": "2026-11-26",
-            "previousNav": 97.8838,
-            "change": 0.3095,
-            "changePercent": 0.3162
+            "navDate": "2026-12-04",
+            "nav": 98.5046,
+            "previousDate": "2026-11-27",
+            "previousNav": 97.0012,
+            "change": 1.5034,
+            "changePercent": 1.5499
           },
           {
-            "navDate": "2026-12-10",
-            "nav": 98.302,
-            "previousDate": "2026-12-03",
-            "previousNav": 98.1933,
-            "change": 0.1087,
-            "changePercent": 0.1107
+            "navDate": "2026-12-11",
+            "nav": 99.0752,
+            "previousDate": "2026-12-04",
+            "previousNav": 98.5046,
+            "change": 0.5706,
+            "changePercent": 0.5793
           }
         ]
       },
@@ -196,112 +196,112 @@
         "schemeCode": "113177",
         "name": "Nippon India Small Cap Fund",
         "plan": "Regular Growth",
-        "nav": 182.3171,
-        "navDate": "2026-12-10",
+        "nav": 182.4727,
+        "navDate": "2026-12-11",
         "weeklyHistory": [
           {
-            "navDate": "2026-09-17",
-            "nav": 182.688,
-            "previousDate": "2026-09-10",
-            "previousNav": 185.3413,
-            "change": -2.6533,
-            "changePercent": -1.4316
+            "navDate": "2026-09-18",
+            "nav": 185.2351,
+            "previousDate": "2026-09-11",
+            "previousNav": 185.3841,
+            "change": -0.149,
+            "changePercent": -0.0804
           },
           {
-            "navDate": "2026-09-24",
-            "nav": 183.7587,
-            "previousDate": "2026-09-17",
-            "previousNav": 182.688,
-            "change": 1.0707,
-            "changePercent": 0.5861
+            "navDate": "2026-09-25",
+            "nav": 184.023,
+            "previousDate": "2026-09-18",
+            "previousNav": 185.2351,
+            "change": -1.2121,
+            "changePercent": -0.6544
           },
           {
             "navDate": "2026-10-01",
             "nav": 178.9402,
-            "previousDate": "2026-09-24",
-            "previousNav": 183.7587,
-            "change": -4.8185,
-            "changePercent": -2.6222
+            "previousDate": "2026-09-25",
+            "previousNav": 184.023,
+            "change": -5.0828,
+            "changePercent": -2.762
           },
           {
-            "navDate": "2026-10-08",
-            "nav": 177.7183,
+            "navDate": "2026-10-09",
+            "nav": 178.9145,
             "previousDate": "2026-10-01",
             "previousNav": 178.9402,
-            "change": -1.2219,
-            "changePercent": -0.6829
+            "change": -0.0257,
+            "changePercent": -0.0144
           },
           {
-            "navDate": "2026-10-15",
-            "nav": 178.8731,
-            "previousDate": "2026-10-08",
-            "previousNav": 177.7183,
-            "change": 1.1548,
-            "changePercent": 0.6498
+            "navDate": "2026-10-16",
+            "nav": 178.8689,
+            "previousDate": "2026-10-09",
+            "previousNav": 178.9145,
+            "change": -0.0456,
+            "changePercent": -0.0255
           },
           {
-            "navDate": "2026-10-22",
-            "nav": 171.4001,
-            "previousDate": "2026-10-15",
-            "previousNav": 178.8731,
-            "change": -7.473,
-            "changePercent": -4.1778
+            "navDate": "2026-10-23",
+            "nav": 167.2953,
+            "previousDate": "2026-10-16",
+            "previousNav": 178.8689,
+            "change": -11.5736,
+            "changePercent": -6.4704
           },
           {
-            "navDate": "2026-10-29",
-            "nav": 173.309,
-            "previousDate": "2026-10-22",
-            "previousNav": 171.4001,
-            "change": 1.9089,
-            "changePercent": 1.1137
+            "navDate": "2026-10-30",
+            "nav": 170.4087,
+            "previousDate": "2026-10-23",
+            "previousNav": 167.2953,
+            "change": 3.1134,
+            "changePercent": 1.861
           },
           {
-            "navDate": "2026-11-05",
-            "nav": 177.4414,
-            "previousDate": "2026-10-29",
-            "previousNav": 173.309,
-            "change": 4.1324,
-            "changePercent": 2.3844
+            "navDate": "2026-11-06",
+            "nav": 176.0283,
+            "previousDate": "2026-10-30",
+            "previousNav": 170.4087,
+            "change": 5.6196,
+            "changePercent": 3.2977
           },
           {
-            "navDate": "2026-11-12",
-            "nav": 181.0775,
-            "previousDate": "2026-11-05",
-            "previousNav": 177.4414,
-            "change": 3.6361,
-            "changePercent": 2.0492
+            "navDate": "2026-11-13",
+            "nav": 180.5077,
+            "previousDate": "2026-11-06",
+            "previousNav": 176.0283,
+            "change": 4.4794,
+            "changePercent": 2.5447
           },
           {
-            "navDate": "2026-11-19",
-            "nav": 179.7167,
-            "previousDate": "2026-11-12",
-            "previousNav": 181.0775,
-            "change": -1.3608,
-            "changePercent": -0.7515
+            "navDate": "2026-11-20",
+            "nav": 179.8094,
+            "previousDate": "2026-11-13",
+            "previousNav": 180.5077,
+            "change": -0.6983,
+            "changePercent": -0.3869
           },
           {
-            "navDate": "2026-11-26",
-            "nav": 179.0683,
-            "previousDate": "2026-11-19",
-            "previousNav": 179.7167,
-            "change": -0.6484,
-            "changePercent": -0.3608
+            "navDate": "2026-11-27",
+            "nav": 179.8683,
+            "previousDate": "2026-11-20",
+            "previousNav": 179.8094,
+            "change": 0.0589,
+            "changePercent": 0.0328
           },
           {
-            "navDate": "2026-12-03",
-            "nav": 182.0905,
-            "previousDate": "2026-11-26",
-            "previousNav": 179.0683,
-            "change": 3.0222,
-            "changePercent": 1.6877
+            "navDate": "2026-12-04",
+            "nav": 181.7499,
+            "previousDate": "2026-11-27",
+            "previousNav": 179.8683,
+            "change": 1.8816,
+            "changePercent": 1.0461
           },
           {
-            "navDate": "2026-12-10",
-            "nav": 182.3171,
-            "previousDate": "2026-12-03",
-            "previousNav": 182.0905,
-            "change": 0.2266,
-            "changePercent": 0.1244
+            "navDate": "2026-12-11",
+            "nav": 182.4727,
+            "previousDate": "2026-12-04",
+            "previousNav": 181.7499,
+            "change": 0.7228,
+            "changePercent": 0.3977
           }
         ]
       },
@@ -309,112 +309,112 @@
         "schemeCode": "104683",
         "name": "ICICI Prudential Arbitrage Fund",
         "plan": "Regular Growth",
-        "nav": 37.2463,
-        "navDate": "2026-12-10",
+        "nav": 37.2655,
+        "navDate": "2026-12-11",
         "weeklyHistory": [
           {
-            "navDate": "2026-09-17",
-            "nav": 36.7793,
-            "previousDate": "2026-09-10",
-            "previousNav": 36.8243,
-            "change": -0.045,
-            "changePercent": -0.1222
+            "navDate": "2026-09-18",
+            "nav": 36.8429,
+            "previousDate": "2026-09-11",
+            "previousNav": 36.7477,
+            "change": 0.0952,
+            "changePercent": 0.2591
           },
           {
-            "navDate": "2026-09-24",
-            "nav": 36.8225,
-            "previousDate": "2026-09-17",
-            "previousNav": 36.7793,
-            "change": 0.0432,
-            "changePercent": 0.1175
+            "navDate": "2026-09-25",
+            "nav": 36.8577,
+            "previousDate": "2026-09-18",
+            "previousNav": 36.8429,
+            "change": 0.0148,
+            "changePercent": 0.0402
           },
           {
             "navDate": "2026-10-01",
             "nav": 36.8704,
-            "previousDate": "2026-09-24",
-            "previousNav": 36.8225,
-            "change": 0.0479,
-            "changePercent": 0.1301
+            "previousDate": "2026-09-25",
+            "previousNav": 36.8577,
+            "change": 0.0127,
+            "changePercent": 0.0345
           },
           {
-            "navDate": "2026-10-08",
-            "nav": 36.9217,
+            "navDate": "2026-10-09",
+            "nav": 36.9173,
             "previousDate": "2026-10-01",
             "previousNav": 36.8704,
-            "change": 0.0513,
-            "changePercent": 0.1391
+            "change": 0.0469,
+            "changePercent": 0.1272
           },
           {
-            "navDate": "2026-10-15",
-            "nav": 36.9432,
-            "previousDate": "2026-10-08",
-            "previousNav": 36.9217,
-            "change": 0.0215,
-            "changePercent": 0.0582
+            "navDate": "2026-10-16",
+            "nav": 36.9771,
+            "previousDate": "2026-10-09",
+            "previousNav": 36.9173,
+            "change": 0.0598,
+            "changePercent": 0.162
           },
           {
-            "navDate": "2026-10-22",
-            "nav": 36.9844,
-            "previousDate": "2026-10-15",
-            "previousNav": 36.9432,
-            "change": 0.0412,
-            "changePercent": 0.1115
+            "navDate": "2026-10-23",
+            "nav": 37.0638,
+            "previousDate": "2026-10-16",
+            "previousNav": 36.9771,
+            "change": 0.0867,
+            "changePercent": 0.2345
           },
           {
-            "navDate": "2026-10-29",
-            "nav": 36.979,
-            "previousDate": "2026-10-22",
-            "previousNav": 36.9844,
-            "change": -0.0054,
-            "changePercent": -0.0146
+            "navDate": "2026-10-30",
+            "nav": 37.04,
+            "previousDate": "2026-10-23",
+            "previousNav": 37.0638,
+            "change": -0.0238,
+            "changePercent": -0.0642
           },
           {
-            "navDate": "2026-11-05",
-            "nav": 37.0639,
-            "previousDate": "2026-10-29",
-            "previousNav": 36.979,
-            "change": 0.0849,
-            "changePercent": 0.2296
+            "navDate": "2026-11-06",
+            "nav": 37.1111,
+            "previousDate": "2026-10-30",
+            "previousNav": 37.04,
+            "change": 0.0711,
+            "changePercent": 0.192
           },
           {
-            "navDate": "2026-11-12",
-            "nav": 37.1438,
-            "previousDate": "2026-11-05",
-            "previousNav": 37.0639,
-            "change": 0.0799,
-            "changePercent": 0.2156
+            "navDate": "2026-11-13",
+            "nav": 37.1188,
+            "previousDate": "2026-11-06",
+            "previousNav": 37.1111,
+            "change": 0.0077,
+            "changePercent": 0.0207
           },
           {
-            "navDate": "2026-11-19",
-            "nav": 37.1539,
-            "previousDate": "2026-11-12",
-            "previousNav": 37.1438,
-            "change": 0.0101,
-            "changePercent": 0.0272
+            "navDate": "2026-11-20",
+            "nav": 37.201,
+            "previousDate": "2026-11-13",
+            "previousNav": 37.1188,
+            "change": 0.0822,
+            "changePercent": 0.2215
           },
           {
-            "navDate": "2026-11-26",
-            "nav": 37.1658,
-            "previousDate": "2026-11-19",
-            "previousNav": 37.1539,
-            "change": 0.0119,
-            "changePercent": 0.032
+            "navDate": "2026-11-27",
+            "nav": 37.2497,
+            "previousDate": "2026-11-20",
+            "previousNav": 37.201,
+            "change": 0.0487,
+            "changePercent": 0.1309
           },
           {
-            "navDate": "2026-12-03",
-            "nav": 37.2212,
-            "previousDate": "2026-11-26",
-            "previousNav": 37.1658,
-            "change": 0.0554,
-            "changePercent": 0.1491
+            "navDate": "2026-12-04",
+            "nav": 37.2104,
+            "previousDate": "2026-11-27",
+            "previousNav": 37.2497,
+            "change": -0.0393,
+            "changePercent": -0.1055
           },
           {
-            "navDate": "2026-12-10",
-            "nav": 37.2463,
-            "previousDate": "2026-12-03",
-            "previousNav": 37.2212,
-            "change": 0.0251,
-            "changePercent": 0.0674
+            "navDate": "2026-12-11",
+            "nav": 37.2655,
+            "previousDate": "2026-12-04",
+            "previousNav": 37.2104,
+            "change": 0.0551,
+            "changePercent": 0.1481
           }
         ]
       },
@@ -422,112 +422,112 @@
         "schemeCode": "113296",
         "name": "Nippon India Index Fund - Nifty 50 Plan",
         "plan": "Regular Growth",
-        "nav": 43.9363,
-        "navDate": "2026-12-10",
+        "nav": 44.2814,
+        "navDate": "2026-12-11",
         "weeklyHistory": [
           {
-            "navDate": "2026-09-17",
-            "nav": 39.7667,
-            "previousDate": "2026-09-10",
-            "previousNav": 40.124,
-            "change": -0.3573,
-            "changePercent": -0.8905
+            "navDate": "2026-09-18",
+            "nav": 39.8957,
+            "previousDate": "2026-09-11",
+            "previousNav": 39.9875,
+            "change": -0.0918,
+            "changePercent": -0.2296
           },
           {
-            "navDate": "2026-09-24",
-            "nav": 39.4089,
-            "previousDate": "2026-09-17",
-            "previousNav": 39.7667,
-            "change": -0.3578,
-            "changePercent": -0.8997
+            "navDate": "2026-09-25",
+            "nav": 39.5406,
+            "previousDate": "2026-09-18",
+            "previousNav": 39.8957,
+            "change": -0.3551,
+            "changePercent": -0.8901
           },
           {
             "navDate": "2026-10-01",
             "nav": 38.3094,
-            "previousDate": "2026-09-24",
-            "previousNav": 39.4089,
-            "change": -1.0995,
-            "changePercent": -2.79
+            "previousDate": "2026-09-25",
+            "previousNav": 39.5406,
+            "change": -1.2312,
+            "changePercent": -3.1138
           },
           {
-            "navDate": "2026-10-08",
-            "nav": 37.9806,
+            "navDate": "2026-10-09",
+            "nav": 38.4731,
             "previousDate": "2026-10-01",
             "previousNav": 38.3094,
-            "change": -0.3288,
-            "changePercent": -0.8583
+            "change": 0.1637,
+            "changePercent": 0.4273
           },
           {
-            "navDate": "2026-10-15",
-            "nav": 39.2888,
-            "previousDate": "2026-10-08",
-            "previousNav": 37.9806,
-            "change": 1.3082,
-            "changePercent": 3.4444
+            "navDate": "2026-10-16",
+            "nav": 39.5471,
+            "previousDate": "2026-10-09",
+            "previousNav": 38.4731,
+            "change": 1.074,
+            "changePercent": 2.7916
           },
           {
-            "navDate": "2026-10-22",
-            "nav": 38.7613,
-            "previousDate": "2026-10-15",
-            "previousNav": 39.2888,
-            "change": -0.5275,
-            "changePercent": -1.3426
+            "navDate": "2026-10-23",
+            "nav": 38.6148,
+            "previousDate": "2026-10-16",
+            "previousNav": 39.5471,
+            "change": -0.9323,
+            "changePercent": -2.3574
           },
           {
-            "navDate": "2026-10-29",
-            "nav": 39.1906,
-            "previousDate": "2026-10-22",
-            "previousNav": 38.7613,
-            "change": 0.4293,
-            "changePercent": 1.1075
+            "navDate": "2026-10-30",
+            "nav": 39.3889,
+            "previousDate": "2026-10-23",
+            "previousNav": 38.6148,
+            "change": 0.7741,
+            "changePercent": 2.0047
           },
           {
-            "navDate": "2026-11-05",
-            "nav": 41.9195,
-            "previousDate": "2026-10-29",
-            "previousNav": 39.1906,
-            "change": 2.7289,
-            "changePercent": 6.9631
+            "navDate": "2026-11-06",
+            "nav": 42.7718,
+            "previousDate": "2026-10-30",
+            "previousNav": 39.3889,
+            "change": 3.3829,
+            "changePercent": 8.5885
           },
           {
-            "navDate": "2026-11-12",
-            "nav": 43.2341,
-            "previousDate": "2026-11-05",
-            "previousNav": 41.9195,
-            "change": 1.3146,
-            "changePercent": 3.136
+            "navDate": "2026-11-13",
+            "nav": 42.9688,
+            "previousDate": "2026-11-06",
+            "previousNav": 42.7718,
+            "change": 0.197,
+            "changePercent": 0.4606
           },
           {
-            "navDate": "2026-11-19",
-            "nav": 43.5975,
-            "previousDate": "2026-11-12",
-            "previousNav": 43.2341,
-            "change": 0.3634,
-            "changePercent": 0.8405
+            "navDate": "2026-11-20",
+            "nav": 44.0859,
+            "previousDate": "2026-11-13",
+            "previousNav": 42.9688,
+            "change": 1.1171,
+            "changePercent": 2.5998
           },
           {
-            "navDate": "2026-11-26",
-            "nav": 44.2261,
-            "previousDate": "2026-11-19",
-            "previousNav": 43.5975,
-            "change": 0.6286,
-            "changePercent": 1.4418
+            "navDate": "2026-11-27",
+            "nav": 43.7518,
+            "previousDate": "2026-11-20",
+            "previousNav": 44.0859,
+            "change": -0.3341,
+            "changePercent": -0.7578
           },
           {
-            "navDate": "2026-12-03",
-            "nav": 43.8187,
-            "previousDate": "2026-11-26",
-            "previousNav": 44.2261,
-            "change": -0.4074,
-            "changePercent": -0.9212
+            "navDate": "2026-12-04",
+            "nav": 43.9042,
+            "previousDate": "2026-11-27",
+            "previousNav": 43.7518,
+            "change": 0.1524,
+            "changePercent": 0.3483
           },
           {
-            "navDate": "2026-12-10",
-            "nav": 43.9363,
-            "previousDate": "2026-12-03",
-            "previousNav": 43.8187,
-            "change": 0.1176,
-            "changePercent": 0.2684
+            "navDate": "2026-12-11",
+            "nav": 44.2814,
+            "previousDate": "2026-12-04",
+            "previousNav": 43.9042,
+            "change": 0.3772,
+            "changePercent": 0.8591
           }
         ]
       }
